@@ -1,27 +1,18 @@
 # Siddhant Upadhyay | Portfolio
 
-My personal student portfolio: a black, modern, one-page website.
+A dark, violet, animated one-page portfolio. Live at https://sidupdy2009-ops.github.io
 
-I am a B.Tech first year computer science student at BBS College of Engineering and Technology, interested in website design.
+I am a first year B.Tech computer science student at BBS College of Engineering and Technology, interested in website design.
 
 ## Sections
-
-- **About**: who I am
-- **Skills**: website design (main interest), Python and data structures and algorithms (learning)
-- **Projects**
-  - Practice quiz websites (made)
-  - Task automation bot (in progress)
-  - City bus tracker (planned)
-  - Cloud storage app (planned)
-- **Contact**: email, GitHub and college
+Home, About, Skills, Projects, Journey, GitHub and Contact.
 
 ## Built with
+HTML, CSS and JavaScript in a single file, with no build step. Fonts: Space Grotesk, Inter and Sora.
 
-- HTML and CSS
-- Google Fonts: Bodoni Moda, Manrope and JetBrains Mono
-- Responsive layout for desktop and mobile
+## Files
+- `index.html`: the website
+- `og.png`: preview image shown when the link is shared
 
 ## Contact
-
-- Email: sidupdy2009@gmail.com
-- GitHub: [sidupdy2009-ops](https://github.com/sidupdy2009-ops)
+sidupdy2009@gmail.com
